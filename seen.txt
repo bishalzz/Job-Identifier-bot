@@ -478,3 +478,9 @@ medicalassistant|cutiscare
 technicalsalesengineer|nemaxnepalindustries
 205210
 businessdevelopmentofficersoftware|crossovernepal
+205279
+salesexecutivehardwareshowroom|innovativeinfinityitsolution
+205280
+digitalmarketingmanager|innovativeinfinityitsolution
+205252
+misofficer|agrothaifoods
