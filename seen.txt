@@ -490,3 +490,5 @@ firmwareengineer|650techsolutions
 auditmanager|psrmassociates
 kumari-78146
 resourcedeveloper|empowermentadvisorspltd
+kumari-78371
+graphicdesignervideoeditor|twbcreatives
