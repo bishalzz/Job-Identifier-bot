@@ -622,3 +622,5 @@ serveradministratordevops|mtc
 directoritsolutionsservicesoperation|itcompany
 205986
 itofficer|nepalassociationofforeignemploymentagencies
+206029
+hrofficer|anfmcgcompany
