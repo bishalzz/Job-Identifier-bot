@@ -620,3 +620,5 @@ motiongraphicdesigner|areputedrealestatecompany
 serveradministratordevops|mtc
 205987
 directoritsolutionsservicesoperation|itcompany
+205986
+itofficer|nepalassociationofforeignemploymentagencies
