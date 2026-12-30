@@ -642,3 +642,5 @@ areasalesmanagersoftware|crossovernepal
 graphicdesigner|nepalphotosansar
 206135
 systemanalyst|nepaldigitalpaymentscompanylimited
+kumari-78779
+hotelmanagementsoftwaretrainer|aegissoftwarecorporation
