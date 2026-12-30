@@ -644,3 +644,5 @@ graphicdesigner|nepalphotosansar
 systemanalyst|nepaldigitalpaymentscompanylimited
 kumari-78779
 hotelmanagementsoftwaretrainer|aegissoftwarecorporation
+kumari-78798
+graphicandvideodesigner|classictech
